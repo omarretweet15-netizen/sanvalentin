@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuestra Historia ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Poppins:wght@300&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    background:black;
+    color:white;
+    font-family:'Poppins', sans-serif;
+    overflow:hidden;
+    text-align:center;
+}
+
+/* INTRO CINEMATOGRÁFICA */
+.intro{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    animation: fadeOut 4s forwards;
+    animation-delay:6s;
+}
+
+.intro h1{
+    font-family:'Cinzel', serif;
+    font-size:38px;
+    letter-spacing:3px;
+    animation: fadeIn 3s ease-in-out;
+}
+
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+@keyframes fadeOut{
+    to{opacity:0; visibility:hidden;}
+}
+
+/* CONTENIDO PRINCIPAL */
+.container{
+    padding:30px;
+    opacity:0;
+    animation: aparecer 3s forwards;
+    animation-delay:7s;
+}
+
+@keyframes aparecer{
+    to{opacity:1;}
+}
+
+.photo{
+    margin:20px auto;
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    overflow:hidden;
+    border:4px solid #ff4da6;
+    box-shadow:0 0 50px #ff4da6;
+}
+
+.photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+h2{
+    font-size:28px;
+    color:#ff4da6;
+}
+
+.texto{
+    max-width:600px;
+    margin:auto;
+    line-height:1.8;
+}
+
+button{
+    margin-top:25px;
+    padding:12px 25px;
+    border:none;
+    background:#ff4da6;
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+    font-size:16px;
+}
+
+button:hover{
+    transform:scale(1.1);
+    background:#ff1a8c;
+}
+</style>
+</head>
+
+<body>
+
+<audio id="musica" loop>
+<source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<div class="intro">
+    <h1>Una Historia Escrita por el Destino...</h1>
+    <p>Desde aquel momento que te obligue a jugar conmigo al roblox  💖</p>
+</div>
+
+<div class="container">
+
+    <h2>Shai Wiesma mi bb ❤️</h2>
+
+    <div class="photo">
+        <img src="shai.jpg" alt="Mi amor">
+    </div>
+
+    <div class="texto">
+        <p>
+        Desde el momento en que llegaste a mi vida,
+        entendí que el amor sí existe.
+        </p>
+
+        <p>
+        Cada 3 de cada mes celebro el día
+        en que mi corazón encontró su lugar.
+        </p>
+
+        <p>
+        Si esta fuera una película,
+        tú serías mi escena favorita,
+        mi capítulo más hermoso
+        y mi final feliz.
+        </p>
+    </div>
+
+    <button onclick="iniciar()">Continuar ❤️</button>
+
+</div>
+
+<script>
+function iniciar(){
+    document.getElementById("musica").play();
+    alert("Te amo más de lo que las palabras pueden explicar, nunca te aleje de mi 💖");
+}
+</script>
+
+</body>
+</html>
